@@ -1,0 +1,15 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+build/
+
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+backend-env-secret.yaml
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
